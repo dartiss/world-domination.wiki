@@ -1,0 +1,1 @@
+There are two shortcodes `[wp_total_market]` and `[wp_crm_market]`. Simply add these, wherever you wish within a post or page, to display the latest total or CRM market share data. 
